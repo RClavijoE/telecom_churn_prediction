@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables de entorno y credenciales
+.env
+*.pem
+*.key
+
+# Jupyter Notebooks (checkpoints)
+.ipynb_checkpoints/
+
+# Archivos del sistema (Windows)
+Thumbs.db
+Desktop.ini
